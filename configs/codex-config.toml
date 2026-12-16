@@ -1,0 +1,19 @@
+# Ready-to-use OpenAI Codex CLI configuration for TeamoRouter (native Responses API)
+# Save to:
+#   macOS / Linux: ~/.codex/config.toml
+#   Windows:       %USERPROFILE%\.codex\config.toml
+#
+# Then set OPENAI_API_KEY to your TeamoRouter API key.
+
+model_provider = "teamorouter"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+
+# Uncomment to enable Fast Mode by default (2x token rate):
+# service_tier = "fast"
+
+[model_providers.teamorouter]
+name = "TeamoRouter"
+base_url = "https://api.teamorouter.com/v1"
+env_key = "OPENAI_API_KEY"
+wire_api = "responses"
