@@ -250,3 +250,8 @@ curl -sS https://api.teamorouter.com/v1/chat/completions \
 - [Claude Code в России — подробный разбор](https://teamorouter.com/ru/blogs/claude-code-in-russia?utm_source=github&utm_medium=readme&utm_campaign=claude-code-codex-russia)
 - [Codex CLI в России — подробный разбор](https://teamorouter.com/ru/blogs/codex-in-russia?utm_source=github&utm_medium=readme&utm_campaign=claude-code-codex-russia)
 - [Gemini API в России — подробный разбор](https://teamorouter.com/ru/blogs/gemini-in-russia?utm_source=github&utm_medium=readme&utm_campaign=claude-code-codex-russia)
+
+**Связанные репозитории TeamoRouter:**
+- [teamo-lab/claude-code-kazakhstan-uzbekistan](https://github.com/teamo-lab/claude-code-kazakhstan-uzbekistan) — настройка из Казахстана, Узбекистана, Грузии, Армении и Кыргызстана
+- [teamo-lab/new-llm-api-releases](https://github.com/teamo-lab/new-llm-api-releases#русский) — новые модели в день релиза: ID, официальные цены и примеры кода
+- [teamo-lab/ai-api-zhongzhuan](https://github.com/teamo-lab/ai-api-zhongzhuan) — справочник по SDK и CLI-клиентам (ZH)
